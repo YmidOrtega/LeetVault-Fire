@@ -42,3 +42,18 @@ Este proyecto está bajo la licencia MIT.
 ---
 
 > **Nota:** Este repositorio se actualiza constantemente con nuevas soluciones a medida que continúo practicando y resolviendo problemas.
+
+<div align="center">
+
+**Built with ☕ Java**
+
+**by [Ymid Ortega](https://github.com/YmidOrtega)**
+
+[![GitHub](https://img.shields.io/badge/GitHub-YmidOrtega-181717?logo=github)](https://github.com/YmidOrtega)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://linkedin.com/in/ymidortega)
+
+*If you found this project useful, consider giving it a ⭐!*
+
+**© 2025 Ymid Ortega. All Rights Reserved.**
+
+</div>
