@@ -1,59 +1,44 @@
 # LeetVault-Fire
 
-Este repositorio es una colección personal de soluciones y prácticas de problemas de programación, principalmente de la plataforma [LeetCode](https://leetcode.com/). El objetivo es documentar y mejorar mis habilidades en algoritmos y estructuras de datos, resolviendo y explicando problemas clásicos y modernos.
+**My LeetCode solutions in Java: 76 problems, from #1 Two Sum to #2390 Removing Stars From a String.**
+Practice in algorithms and data structures: arrays and strings, two pointers, sliding windows, hash maps,
+stacks and queues, linked lists, binary trees and dynamic programming.
 
-## Características principales
+> A learning project. The solutions are as I wrote them while practicing, not polished afterwards.
 
-- **Respuestas a problemas de LeetCode:** Cada carpeta contiene la solución a un problema específico, implementada en Java, y normalmente nombrada con el número y nombre del problema, por ejemplo:
-  - `N01_TwoSum/TwoSum.java`
-  - `N02_AddTwoNumbers/AddTwoNumbers.java`
-- **Enfoque en buenas prácticas:** Se utilizan estructuras de datos apropiadas, manejo eficiente de condiciones y soluciones tanto iterativas como recursivas, según el problema.
-- **Ejemplos de ejecución:** Los métodos principales suelen incluir ejemplos de uso o pruebas simples para validar la solución.
-- **Organización por carpetas:** Cada problema está organizado en su propia carpeta bajo `src/`, siguiendo el formato `Nxx_NombreDelProblema`.
+## Layout
 
-## Ejemplo de soluciones incluidas
+Each problem has its own package under `src/`, named after its LeetCode number and title:
 
-- **FizzBuzz:** Imprime números del 1 al 100, sustituyendo múltiplos de 3 por "fizz", múltiplos de 5 por "buzz" y ambos por "fizzbuzz".
-- **Two Sum:** Dados un array y un objetivo, encuentra dos índices cuyos valores sumen el objetivo.
-- **Add Two Numbers:** Suma dos números representados como arrays de dígitos.
-- **Palindrome Number:** Verifica si un número es palíndromo.
-- **Roman to Integer:** Convierte un número romano a entero.
-- **Valid Parentheses:** Valida si una cadena de paréntesis está correctamente balanceada.
-- **Merge Strings Alternately:** Une dos cadenas alternando sus caracteres.
+```
+src/
+├── N01_TwoSum/TwoSum.java
+├── N02_AddTwoNumbers/AddTwoNumbers.java
+├── ...
+└── N2390_RemovingStarsFromAString/RemovingStarsFromAString.java
+```
 
-## ¿Cómo utilizar este repositorio?
+Each class holds the method LeetCode asks for, with the signature the problem gives, so it can be pasted
+back into LeetCode as is.
 
-1. Clona el repositorio:
-   ```sh
-   git clone https://github.com/YmidOrtega/LeetVault-Fire.git
-   ```
-2. Abre el proyecto en tu IDE favorito (recomendado: IntelliJ IDEA).
-3. Navega a la carpeta `src/` y explora las soluciones disponibles.
-4. Ejecuta los archivos principales para ver ejemplos y realizar pruebas.
+## Run one
 
-## Contribuciones
+Any JDK works. To call a solution, compile it next to a small class of your own:
 
-Este repositorio es principalmente de uso personal, pero si encuentras algún error o tienes una mejora interesante, ¡no dudes en abrir un issue o pull request!
+```bash
+javac -d out src/N12_IntegerToRoman/IntegerToRoman.java
+```
 
-## Licencia
-
-Este proyecto está bajo la licencia MIT.
+```java
+System.out.println(new N12_IntegerToRoman.IntegerToRoman().intToRoman(2025)); // MMXXV
+```
 
 ---
 
-> **Nota:** Este repositorio se actualiza constantemente con nuevas soluciones a medida que continúo practicando y resolviendo problemas.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/plate-dark.svg" />
+  <img src="docs/img/plate-light.svg" alt="Plate: LeetVault-Fire, handbuilt by Ymid Ortega, Java, 76 LeetCode problems, number 1 to 2390, since 2025. Serial: intToRoman of 2025 is MMXXV, and romanToInt of MMXXV is 2025" width="880" />
+</picture>
 
-<div align="center">
-
-**Built with ☕ Java**
-
-**by [Ymid Ortega](https://github.com/YmidOrtega)**
-
-[![GitHub](https://img.shields.io/badge/GitHub-YmidOrtega-181717?logo=github)](https://github.com/YmidOrtega)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://linkedin.com/in/ymidortega)
-
-*If you found this project useful, consider giving it a ⭐!*
-
-**© 2025 Ymid Ortega. All Rights Reserved.**
-
-</div>
+<sub>The serial is two of the solutions run back to back: #12 writes the year the vault started in Roman
+numerals, and #13 reads it back. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
