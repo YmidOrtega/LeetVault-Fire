@@ -36,9 +36,10 @@ System.out.println(new N12_IntegerToRoman.IntegerToRoman().intToRoman(2025)); //
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/plate-dark.svg" />
-  <img src="docs/img/plate-light.svg" alt="Plate: LeetVault-Fire, handbuilt by Ymid Ortega, Java, 76 LeetCode problems, number 1 to 2390, since 2025. Serial: intToRoman of 2025 is MMXXV, and romanToInt of MMXXV is 2025" width="880" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/seal-dark.svg" />
+  <img src="docs/img/seal-light.svg" alt="Seal: LeetVault-Fire, handbuilt by Ymid, Java, 76 LeetCode problems, number 1 to 2390, since 2025. Serial: intToRoman of 2025 is MMXXV, and romanToInt of MMXXV is 2025" width="880" />
 </picture>
 
 <sub>The serial is two of the solutions run back to back: #12 writes the year the vault started in Roman
-numerals, and #13 reads it back. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
+numerals, and #13 reads it back.
+Each tick of the ring is one of the 76 problems, longer as its number grows. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
